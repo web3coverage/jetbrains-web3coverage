@@ -18,13 +18,17 @@ dependencies {
         intellijIdeaCommunity("2025.1.3")
         pluginVerifier()
         zipSigner()
+        testFramework(org.jetbrains.intellij.platform.gradle.TestFrameworkType.Platform)
     }
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.opentest4j:opentest4j:1.3.0")
 }
 
 kotlin {
     jvmToolchain(21)
     compilerOptions {
+        // No bridge methods for platform interface defaults: Plugin Verifier reports them as internal API overrides.
+        freeCompilerArgs.add("-Xjvm-default=all")
         languageVersion.set(org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_1)
         apiVersion.set(org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_1)
     }
