@@ -8,6 +8,10 @@ Crypto prices, news, market overview and token unlocks from [web3coverage](https
 
 Free. No account and no API key.
 
+## Install
+
+In the IDE open Settings, Plugins, Marketplace, search for **web3coverage** and click Install. Or get it from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37601-web3coverage-crypto).
+
 ## Privacy and network use
 
 The plugin sends requests only to `https://web3coverage.com/mcp` to read public market data. It sends no personal data, no telemetry and nothing about your projects. Data refreshes every 2 minutes while the IDE is open.
