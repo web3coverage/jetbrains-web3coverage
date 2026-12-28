@@ -8,6 +8,16 @@ Crypto prices, news, market overview and token unlocks from [web3coverage](https
 
 Free. No account and no API key.
 
+## Screenshots
+
+Tool window tabs on live data, 22 December 2026.
+
+<img src="docs/market.png" alt="Market tab: market cap, volume, dominance, Fear and Greed index, gainers and losers" width="760">
+
+<img src="docs/unlocks.png" alt="Unlocks tab: token unlocks for the next 30 days" width="760">
+
+<img src="docs/news.png" alt="News tab: latest headlines with source and time" width="760">
+
 ## Install
 
 In the IDE open Settings, Plugins, Marketplace, search for **web3coverage** and click Install. Or get it from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37601-web3coverage-crypto).
